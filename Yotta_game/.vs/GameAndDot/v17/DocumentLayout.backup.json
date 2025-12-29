@@ -1,0 +1,174 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\couch\\GameAndDot\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{52229DB0-608A-4027-86DF-B1E5FA899548}|GameAndDot\\Server.csproj|c:\\couch\\gameanddot\\gameanddot\\gameserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52229DB0-608A-4027-86DF-B1E5FA899548}|GameAndDot\\Server.csproj|solutionrelative:gameanddot\\gameserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52229DB0-608A-4027-86DF-B1E5FA899548}|GameAndDot\\Server.csproj|c:\\couch\\gameanddot\\gameanddot\\logic\\scorecalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52229DB0-608A-4027-86DF-B1E5FA899548}|GameAndDot\\Server.csproj|solutionrelative:gameanddot\\logic\\scorecalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52229DB0-608A-4027-86DF-B1E5FA899548}|GameAndDot\\Server.csproj|c:\\couch\\gameanddot\\gameanddot\\logic\\linevalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52229DB0-608A-4027-86DF-B1E5FA899548}|GameAndDot\\Server.csproj|solutionrelative:gameanddot\\logic\\linevalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52229DB0-608A-4027-86DF-B1E5FA899548}|GameAndDot\\Server.csproj|c:\\couch\\gameanddot\\gameanddot\\clientsession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52229DB0-608A-4027-86DF-B1E5FA899548}|GameAndDot\\Server.csproj|solutionrelative:gameanddot\\clientsession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52229DB0-608A-4027-86DF-B1E5FA899548}|GameAndDot\\Server.csproj|c:\\couch\\gameanddot\\gameanddot\\models\\card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52229DB0-608A-4027-86DF-B1E5FA899548}|GameAndDot\\Server.csproj|solutionrelative:gameanddot\\models\\card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52229DB0-608A-4027-86DF-B1E5FA899548}|GameAndDot\\Server.csproj|c:\\couch\\gameanddot\\gameanddot\\models\\deck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52229DB0-608A-4027-86DF-B1E5FA899548}|GameAndDot\\Server.csproj|solutionrelative:gameanddot\\models\\deck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52229DB0-608A-4027-86DF-B1E5FA899548}|GameAndDot\\Server.csproj|c:\\couch\\gameanddot\\gameanddot\\models\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52229DB0-608A-4027-86DF-B1E5FA899548}|GameAndDot\\Server.csproj|solutionrelative:gameanddot\\models\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5EF48EC-1BC9-4347-8A2A-BC1B49A3CB49}|YProtocol\\YProtocol.csproj|c:\\couch\\gameanddot\\yprotocol\\packets\\playerspacket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5EF48EC-1BC9-4347-8A2A-BC1B49A3CB49}|YProtocol\\YProtocol.csproj|solutionrelative:yprotocol\\packets\\playerspacket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5EF48EC-1BC9-4347-8A2A-BC1B49A3CB49}|YProtocol\\YProtocol.csproj|c:\\couch\\gameanddot\\yprotocol\\ypackettypemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5EF48EC-1BC9-4347-8A2A-BC1B49A3CB49}|YProtocol\\YProtocol.csproj|solutionrelative:yprotocol\\ypackettypemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GameServer.cs",
+              "DocumentMoniker": "C:\\couch\\GameAndDot\\GameAndDot\\GameServer.cs",
+              "RelativeDocumentMoniker": "GameAndDot\\GameServer.cs",
+              "ToolTip": "C:\\couch\\GameAndDot\\GameAndDot\\GameServer.cs",
+              "RelativeToolTip": "GameAndDot\\GameServer.cs",
+              "ViewState": "AgIAANUAAAAAAAAAAAAiwOkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T06:41:24.172Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PlayersPacket.cs",
+              "DocumentMoniker": "C:\\couch\\GameAndDot\\YProtocol\\Packets\\PlayersPacket.cs",
+              "RelativeDocumentMoniker": "YProtocol\\Packets\\PlayersPacket.cs",
+              "ToolTip": "C:\\couch\\GameAndDot\\YProtocol\\Packets\\PlayersPacket.cs",
+              "RelativeToolTip": "YProtocol\\Packets\\PlayersPacket.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T06:46:01.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "YPacketTypeManager.cs",
+              "DocumentMoniker": "C:\\couch\\GameAndDot\\YProtocol\\YPacketTypeManager.cs",
+              "RelativeDocumentMoniker": "YProtocol\\YPacketTypeManager.cs",
+              "ToolTip": "C:\\couch\\GameAndDot\\YProtocol\\YPacketTypeManager.cs",
+              "RelativeToolTip": "YProtocol\\YPacketTypeManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T06:47:04.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Deck.cs",
+              "DocumentMoniker": "C:\\couch\\GameAndDot\\GameAndDot\\Models\\Deck.cs",
+              "RelativeDocumentMoniker": "GameAndDot\\Models\\Deck.cs",
+              "ToolTip": "C:\\couch\\GameAndDot\\GameAndDot\\Models\\Deck.cs",
+              "RelativeToolTip": "GameAndDot\\Models\\Deck.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwDAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T11:45:33.312Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Player.cs",
+              "DocumentMoniker": "C:\\couch\\GameAndDot\\GameAndDot\\Models\\Player.cs",
+              "RelativeDocumentMoniker": "GameAndDot\\Models\\Player.cs",
+              "ToolTip": "C:\\couch\\GameAndDot\\GameAndDot\\Models\\Player.cs",
+              "RelativeToolTip": "GameAndDot\\Models\\Player.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T06:41:19.656Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Card.cs",
+              "DocumentMoniker": "C:\\couch\\GameAndDot\\GameAndDot\\Models\\Card.cs",
+              "RelativeDocumentMoniker": "GameAndDot\\Models\\Card.cs",
+              "ToolTip": "C:\\couch\\GameAndDot\\GameAndDot\\Models\\Card.cs",
+              "RelativeToolTip": "GameAndDot\\Models\\Card.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAuwBwAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T17:05:15.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClientSession.cs",
+              "DocumentMoniker": "C:\\couch\\GameAndDot\\GameAndDot\\ClientSession.cs",
+              "RelativeDocumentMoniker": "GameAndDot\\ClientSession.cs",
+              "ToolTip": "C:\\couch\\GameAndDot\\GameAndDot\\ClientSession.cs",
+              "RelativeToolTip": "GameAndDot\\ClientSession.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAA7wGoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T06:41:21.75Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ScoreCalculator.cs",
+              "DocumentMoniker": "C:\\couch\\GameAndDot\\GameAndDot\\Logic\\ScoreCalculator.cs",
+              "RelativeDocumentMoniker": "GameAndDot\\Logic\\ScoreCalculator.cs",
+              "ToolTip": "C:\\couch\\GameAndDot\\GameAndDot\\Logic\\ScoreCalculator.cs",
+              "RelativeToolTip": "GameAndDot\\Logic\\ScoreCalculator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T06:41:07.63Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LineValidator.cs",
+              "DocumentMoniker": "C:\\couch\\GameAndDot\\GameAndDot\\Logic\\LineValidator.cs",
+              "RelativeDocumentMoniker": "GameAndDot\\Logic\\LineValidator.cs",
+              "ToolTip": "C:\\couch\\GameAndDot\\GameAndDot\\Logic\\LineValidator.cs",
+              "RelativeToolTip": "GameAndDot\\Logic\\LineValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T06:41:02.231Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
